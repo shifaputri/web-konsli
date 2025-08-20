@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Daily Dessert - Toko Kue Rumahan</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🧁 Daily Dessert</div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#pemesanan">Pesan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Daily Dessert</h1>
+                <p>Daily Dessert adalah toko kue yang berdedikasi untuk menyajikan berbagai pilihan kue dan dessert yang menggugah selera, dibuat dengan bahan-bahan berkualitas tinggi dan penuh cinta.
+
+Oleh karena itu, kami menawarkan berbagai macam kue, mulai dari kue klasik hingga inovasi modern, yang cocok untuk setiap kesempatan atau sekadar camilan manis di sore hari.</p>
+                <a href="#pemesanan" class="cta-button">Pesan Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu">
+        <div class="container">
+            <h2 class="section-title">Menu Spesial Kami</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>MOCHI</h3>
+                    <p>Setiap bola mochi ini diisi dengan berbagai isian manis, menciptakan kombinasi rasa yang menarik dan memuaskan.</p>
+                    <div class="price">Mulai dari Rp 5.000</div>
+                </div>
+                <div class="menu-item">
+                    <h3>SANDWICH</h3>
+                    <p>Perpaduan segar krim vanilla whipped cream dengan potongan buah premium seperti stroberi, kiwi, dan mangga. Dessert sandwich yang ringan dengan rasa manis alami.</p>
+                    <div class="price">Rp 8.000 / pcs</div>
+                </div>
+                <div class="menu-item">
+                    <h3>CLASSIC BROWNIES</h3>
+                    <p>Brownies klasik yang kaya akan cokelat, dengan tekstur fudgy yang lembut dan sedikit chewy. Setiap gigitan memberikan rasa cokelat yang mendalam, sempurna untuk pecinta cokelat sejati.</p>
+                    <div class="price">Rp 15.000 / box</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pemesanan">
+        <div class="container">
+            <h2 class="section-title">Pemesanan Online</h2>
+            <div class="order-form">
+                <form id="orderForm"
+                    action="https://formspree.io/f/manbgjzk"
+                    method="POST">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefon">Nomor Telefon</label>
+                        <input type="tel" id="telefon" name="telefon" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="alamat">Alamat Lengkap</label>
+                        <textarea id="alamat" name="alamat" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="produk">Pilih Produk</label>
+                        <select id="produk" name="produk" required>
+                            <option value="">-- Pilih Menu --</option>
+                            <option value="kue-ulang-tahun">Mochi</option>
+                            <option value="cupcake">Sandwich</option>
+                            <option value="slice-cake">Classic Brownies</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="jumlah">Jumlah</label>
+                        <input type="number" id="jumlah" name="jumlah" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tanggal">Tanggal Pengambilan</label>
+                        <input type="date" id="tanggal" name="tanggal" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="catatan">Catatan Khusus (Opsional)</label>
+                        <textarea id="catatan" name="catatan" rows="3" placeholder="Tuliskan permintaan khusus seperti tulisan di kue, warna, atau rasa..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Kirim Pesanan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🧁 Daily Dessert</h3>
+                    <p>Toko kue rumahan yang menghadirkan kelezatan dan kebahagiaan dalam setiap gigitan. Dibuat dengan cinta dan bahan terbaik.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak Kami</h3>
+                    <p>📧 dailydessert@gmail.com<br>
+                    📱 0812-3456-7890<br>
+                    📞 (031) 123-4567</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <p>📘 Facebook: Daily Dessert<br>
+                    📷 Instagram: @dailydessert_sby<br>
+                    📹 TikTok: @dailydessertofficial</p>
+                </div>
+            </div>
+            <hr style="margin: 2rem 0; border-color: rgba(255, 255, 255, 0.3);">
+            <p>&copy; 2025 Daily Dessert. All rights reserved. Made with ❤ in Surabaya</p>
+        </div>
+    </footer>
+
